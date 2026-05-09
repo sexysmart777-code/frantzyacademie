@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ht">
+        <head>
+		     <meta charset="utf-8">
+			 <meta name="viewport" content="width=device-width initial-scale=1.0">
+			 <title>mon premier site internet fantastique</title>
+	    </head>
+		<body>
+		      <h1>frantzy</h1>
+			  <h2>frantzy</h2>
+			  <h3>frabtzy</h3>
+			  <h6>frantzy</h6>
+			  <p>ma maman ma mis a <strong>l'ecole</strong> pour apprendre<i> mon ABC</i> et <b>je sais bien mon ABc</b> ,toto a trouve sa soucoupe vide</p>
+			  
+			  <img src="afro.jpg" width="400" height="500">
+			  <ul>
+			       <li>frantzy</li>
+				   <li>pierre</li>
+				   <li>jean</li>
+				   <li>pierrot</li>
+				   <li>cesar</li>
+			  </ul>
+			   <audio src="zanmi.mp3" controls="controls">
+			   
+			   </audio>
+			      
+			  <hr>
+			  
+			   <p>ma maman ma mis a l'ecole<u> pour apprendre mon ABC</u> et je sais bien mon ABc ,<mark>toto a trouve sa soucoupe</mark> vide</p>
+			   
+			   <ol>
+			       <li>francesse</li>
+				   <li>marjorie</li>
+				   <li>christelle</li>
+				   <li>sarah</li>
+				   <li>morayah</li>
+			   </ol>
+			    <ol reversed="5"  >
+			       <li>francesse</li>
+				   <li>marjorie</li>
+				   <li>christelle</li>
+				   <li>sarah</li>
+				   <li>morayah</li>
+			   </ol>
+			   
+			   <video src="ionic.mp4" controls="controls" width="300" height="200">
+			   
+			   </video>
+			   
+			    <ol type="A">
+			       <li>francesse</li>
+				   <li>marjorie</li>
+				   <li>christelle</li>
+				   <li>sarah</li>
+				   <li>morayah</li>
+			   </ol>
+			    <ol type="A" reversed>
+			       <li>francesse</li>
+				   <li>marjorie</li>
+				   <li>christelle</li>
+				   <li>sarah</li>
+				   <li>morayah</li>
+			   </ol>
+			   
+			   
+			   
+		
+		</body>
+		
+		<footer>
+		</footer>
+</html>		
+		
